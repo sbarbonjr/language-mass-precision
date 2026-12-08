@@ -282,10 +282,17 @@ If you use LMP, please cite:
 
 ```bibtex
 @inproceedings{ceravolo2027lmp,
-  title     = {Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages},
   author    = {Ceravolo, Paolo and Maghool, Samira and Barbon Junior, Sylvio},
-  booktitle = {Proceedings of the International Conference on Process Mining (ICPM 2026)},
-  year      = {2027}
+  title     = {Language-Mass Precision: A Measure-Theoretic View of Finite Logs
+               and Infinite Model Languages},
+  booktitle = {8th International Conference on Process Mining (ICPM 2027)},
+  year      = {2027},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {Rende, Italy},
+  numpages  = {9},
+  doi       = {10.1145/3873058.3873068},
+  note = {Earlier preprint version: \url{https://arxiv.org/abs/2612.06345v1}}
 }
 ```
 
